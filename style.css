@@ -1,0 +1,160 @@
+*{
+    font-family: "Inter", sans-serif;
+   
+}
+
+
+
+.buts{
+    border: 2px solid #27ae60;
+    padding: 10px 18px;
+    color:  #ffffff;
+    background: #27ae60;
+
+}
+.buts i{
+    color: #27ae60;
+
+}
+.buts:hover{
+    border: 2px solid #27ae60;
+    background: #27ae60;
+}
+
+buts:hover {
+    background: #27ae60;
+    color: #27ae60;
+}
+
+
+
+
+
+.call {
+    color: white;
+    background: linear-gradient( to right,#0ACEFE,#2699FB);
+    padding: 10px 18px ;
+}
+
+.banner h1{
+    font-size: 52px;
+    font-weight: 600;
+
+}
+.banner h1 span {
+    color: #2699FB;
+}
+
+.banner p {
+    font-size: 22px;
+}
+
+.banner ul {
+    list-style: none;
+}
+
+.banner button {
+    width: 50%;
+    padding: 10px 0px;
+    
+}
+
+.banner button:first-child {
+    background:linear-gradient(to right , #cd45d1,#298de3);
+        border-radius: 20px;
+         border: 1px solid blue;
+}
+
+.banner button:first-child:hover {
+    background:linear-gradient(to right , #51c0e2,#22c460);
+    color: white;
+     
+      
+}
+.abu {
+    background:linear-gradient(to right , #e84ea7,#3d94df);
+    border: 1px solid blue;
+     border-radius: 20px;
+     
+ 
+}
+ .abu a {
+     
+    color: rgb(31 31 32);
+    text-decoration: none;
+ }
+
+.abu:hover {
+    background:linear-gradient(to right , #d8da57,#53d85c);
+    color: white;
+}
+
+.manager {
+    height: 400px;
+    width: 100%
+  
+}
+
+.manager img {
+      border: 1px solid black;
+    border-radius: 20px;
+    width: 99%;
+
+}
+
+.bb {
+    border-radius: 20px;
+}
+
+.high{
+    background:linear-gradient(to right , #323935,#4f8f53);
+}
+
+.high h2 {
+    color: black;
+    font-weight: 700;
+    font-size: 32px;
+}
+
+.high p {
+    font-size: 18px;
+}
+
+.lis h4 {
+    font-size: 20px;
+    font-weight: 600;
+
+}
+
+.lis p {
+    font-size: 15px;
+}
+
+.lis {
+    border: 1px solid black;
+    border-radius: 20px;
+}
+
+.lis img {
+    height: 70px;
+    width: 70px;
+    border-radius: 10px;
+}
+
+
+.ois{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+  
+}
+
+
+
+.ois button{ 
+    margin-right: 10px;
+   
+}

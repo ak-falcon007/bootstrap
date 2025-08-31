@@ -1,0 +1,67 @@
+@media only screen and (min-width:195px) and (max-width:575px) {
+    .btn-outer{
+        position: fixed;
+        bottom: 0px;
+        width: 100%;
+        background-color: white;
+        left: 0px;
+        justify-content: center !important;
+        z-index: 1;
+    }
+
+    .btn-outer , .call{
+        padding: 14px 13px;
+        font-size: 12px;
+    }
+    
+    
+.banner h1{
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 35px;
+}
+.banner br {
+    display: none;
+}
+
+.banner p , .banner ul li  {
+    font-size: 16px;
+}
+
+.bannerbtn {
+    font-size: 12px;
+        padding: 1px 0px;
+}
+
+.manager {
+    height: 150px;
+    width: 100%;
+    justify-content: center !important;
+    margin-top: 0px !important;
+}
+
+
+.high h2 {
+    font-size: 24px;
+}
+
+.high p {
+    font-size: 16px;
+}
+
+.ois {
+     display: flex;
+     align-items: center;
+     padding-bottom: 55px;
+     justify-content: start;
+}
+
+}
+
+
+@media (min-width: 1400px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1170px;
+    }
+}
